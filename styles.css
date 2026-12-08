@@ -52,6 +52,7 @@ a { color: inherit; text-decoration: none; }
 .hero-core { display: grid; width: 116px; height: 116px; place-items: center; border: 1px solid rgba(184, 42, 58, .55); border-radius: 50%; box-shadow: 0 0 80px rgba(184, 42, 58, .08); }
 .hero-symbol { width: 76px; height: 76px; color: var(--red); }
 .hero-symbol path { fill: none; stroke: currentColor; stroke-width: 4.8; stroke-linecap: round; stroke-linejoin: round; }
+.hero-symbol circle { fill: currentColor; }
 .art-label, .art-index { position: absolute; color: var(--muted); font: 9px var(--mono); letter-spacing: .12em; }
 .label-one { top: 77px; right: 25px; }
 .label-two { bottom: 74px; left: 42px; }
