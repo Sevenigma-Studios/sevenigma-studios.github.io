@@ -4,7 +4,7 @@ Official website and portfolio for Sevenigma Studios.
 
 **Live site:** [sevenigma-studios.github.io](https://sevenigma-studios.github.io/)
 
-The site introduces the studio, its web services and selected in-house projects. Concept visuals are labelled as concepts.
+The site describes the studio's web design, front-end development and digital interface services.
 
 ## Built with
 
