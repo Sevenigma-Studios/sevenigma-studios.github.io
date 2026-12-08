@@ -19,7 +19,7 @@ a { color: inherit; text-decoration: none; }
 .skip-link:focus { top: 1rem; }
 .section-wrap, .site-header { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
 .site-header { position: relative; z-index: 4; display: flex; height: 92px; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
-.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand { display: inline-flex; align-items: center; gap: 6px; }
 .brand-symbol { display: block; width: 56px; height: 56px; overflow: visible; color: var(--red); }
 .brand-symbol text { fill: currentColor; font: 500 29px var(--display); letter-spacing: -.1em; }
 .brand-symbol circle { fill: currentColor; }
@@ -95,7 +95,7 @@ a { color: inherit; text-decoration: none; }
 .contact-note { position: absolute; right: 30px; bottom: 24px; color: #d3a6ab; font: 8px/1.7 var(--mono); letter-spacing: .1em; text-align: right; }
 .site-footer { display: flex; height: 105px; align-items: center; justify-content: space-between; color: #8d898c; font: 10px var(--mono); letter-spacing: .04em; }
 .footer-brand .brand-name { color: var(--paper); font-size: 11px; }
-.footer-brand .brand-symbol { width: 34px; height: 34px; }
+.footer-brand .brand-symbol { width: 42px; height: 42px; }
 
 @media (max-width: 850px) {
   .section-wrap, .site-header { width: min(100% - 44px, 680px); }
