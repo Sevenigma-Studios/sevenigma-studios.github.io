@@ -95,7 +95,7 @@ a { color: inherit; text-decoration: none; }
 .contact-note { position: absolute; right: 30px; bottom: 24px; color: #d3a6ab; font: 8px/1.7 var(--mono); letter-spacing: .1em; text-align: right; }
 .site-footer { display: flex; height: 105px; align-items: center; justify-content: space-between; color: #8d898c; font: 10px var(--mono); letter-spacing: .04em; }
 .footer-brand .brand-name { color: var(--paper); font-size: 11px; }
-.footer-brand .brand-symbol { width: 54px; height: 54px; }
+.footer-brand .brand-symbol { width: 48px; height: 48px; }
 
 @media (max-width: 850px) {
   .section-wrap, .site-header { width: min(100% - 44px, 680px); }
