@@ -4,7 +4,7 @@ Official website and portfolio for Sevenigma Studios.
 
 **Live site:** [sevenigma-studios.github.io](https://sevenigma-studios.github.io/)
 
-The site describes the studio's web design, front-end development and digital interface services.
+The site describes the studio's web design, front-end development and landing page services.
 
 ## Portfolio concepts
 
@@ -32,7 +32,7 @@ The samples can also be opened from their individual `index.html` files. Google 
 
 ## Image credits
 
-The portfolio cards and sample sites use photographs from Unsplash under the [Unsplash License](https://unsplash.com/license):
+The sample sites use photographs from Unsplash under the [Unsplash License](https://unsplash.com/license):
 
 - Barber: [barber cutting a customer's beard](https://unsplash.com/photos/grayscale-photography-of-person-holding-scissor-clipping-mans-beard-fE42nRlBcG8).
 - Café: [cozy coffee shop interior](https://unsplash.com/photos/cozy-coffee-shop-interior-with-plants-and-seating-YzCnnBY3zAA) by Skyler Smith.
