@@ -32,10 +32,12 @@ The samples can also be opened from their individual `index.html` files. Google 
 
 ## Image credits
 
-The sample sites use photographs from Unsplash under the [Unsplash License](https://unsplash.com/license):
+The sample sites and their screenshot previews use photographs from Unsplash under the [Unsplash License](https://unsplash.com/license):
 
 - Barber: [barber cutting a customer's beard](https://unsplash.com/photos/grayscale-photography-of-person-holding-scissor-clipping-mans-beard-fE42nRlBcG8).
 - Café: [cozy coffee shop interior](https://unsplash.com/photos/cozy-coffee-shop-interior-with-plants-and-seating-YzCnnBY3zAA) by Skyler Smith.
 - Construction: [construction site with orange crane](https://unsplash.com/photos/construction-site-with-orange-crane-and-green-trees-yB8JyBR5CF8) by Alexis Neb.
 
 The construction photograph illustrates the fictional concept; it is not a Northline project.
+
+The portfolio previews in `assets/previews/` are screenshots of the sample home pages. Refresh them when those designs change.
